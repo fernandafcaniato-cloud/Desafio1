@@ -77,8 +77,6 @@ fig1.show()
 
 subset = df.query('location == "BRAZIL" or location == "INDIA" or location == "UNITED STATES"')
 subset.head()
-df2 = subset.groupby('location')['people_fully_vaccinated'].sum()
-print(df2)
 
 fig2 = px.pie(subset, values ='people_fully_vaccinated', names = 'location', title = 'comparativo de vacina aplicadas no Brasil, India e USA' )
 fig2.show()
