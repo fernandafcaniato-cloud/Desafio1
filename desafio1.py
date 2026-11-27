@@ -13,9 +13,7 @@ Original file is located at
 a. Configure seu Google Colab para viabilizar a criação do dashboard:
 """
 
-!pip install -q streamlit
-
-"""b. Importe as seguintes bibliotecas:"""
+""b. Importe as seguintes bibliotecas:"""
 
 # Fizemos os imports necessarios
 import pandas as pd
@@ -30,7 +28,7 @@ st.set_page_config(page_title= 'DashVacina', layout= 'wide')
 
 """d. Crie uma variável df e atribua a mesma a leitura do arquivo de Vacinação."""
 
-df = pd.read_csv('/content/vacinacao_corrigido.csv')
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 """e. Dê um nome para seu painel (Dica: use st.title() )."""
 
